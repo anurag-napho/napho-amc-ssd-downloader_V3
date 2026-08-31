@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=80"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "amc-ssd-crawler"
+version = "0.3.0"
+requires-python = ">=3.12"
+dependencies = [
+ "curl_cffi>=0.13,<0.14", "beautifulsoup4>=4.13,<5", "lxml>=5.4,<7",
+ "playwright>=1.55,<2", "PyMuPDF>=1.26,<2", "openpyxl>=3.1,<4",
+ "python-calamine>=0.5,<0.6"
+]
+
+[project.scripts]
+amc-ssd-crawler = "amc_ssd_crawler.cli:main"

@@ -1,0 +1,5 @@
+.venv/
+__pycache__/
+*.pyc
+output/
+data/amfi_amc_schemes.csv
